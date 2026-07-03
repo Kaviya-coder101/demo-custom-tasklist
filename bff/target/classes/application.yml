@@ -1,9 +1,0 @@
-spring:
-  application:
-    name: tasklist-bff
-
-management:
-  endpoints:
-    web:
-      exposure:
-        include: health
